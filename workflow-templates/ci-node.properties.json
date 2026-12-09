@@ -1,0 +1,12 @@
+{
+  "name": "NiloVatorZ Node.js & Next.js CI",
+  "description": "Runs lint, typecheck, tests, and production build on Node.js / Next.js / TypeScript repositories.",
+  "iconName": "octicon rocket",
+  "categories": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "filePatterns": [
+    "package\\.json$"
+  ]
+}

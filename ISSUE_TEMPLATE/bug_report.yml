@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a bug, unexpected behavior, or broken layout in a NiloVatorZ project
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **NiloVatorZ** projects! Please provide clear steps so we can reproduce and fix the issue quickly.
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: Affected Area / Pillar
+      options:
+        - Software, AI & Smart Systems (Web / Mobile / API)
+        - EdTech, Competitions & Scoring
+        - Hardware, IoT & 3D Prototyping
+        - Documentation / Brand Assets
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: Describe what broke and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Exact steps, routes, inputs, or hardware setup needed to trigger the issue.
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. Observe error '...'
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, browser/device, Node/Python version, or board/firmware version.
+      placeholder: "e.g., Windows 11, Chrome 131, Node 22 / ESP32-S3"
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, Screenshots, or Error Output
+      description: Paste relevant console errors, stack traces, or attach screenshots. (Do not include secrets or API keys.)
+      render: shell
+    validations:
+      required: false

@@ -1,0 +1,12 @@
+{
+  "name": "NiloVatorZ Python & Applied AI CI",
+  "description": "Runs Ruff linting and Pytest on Python, AI, and data science repositories.",
+  "iconName": "octicon terminal",
+  "categories": [
+    "Python"
+  ],
+  "filePatterns": [
+    "pyproject\\.toml$",
+    "requirements\\.txt$"
+  ]
+}

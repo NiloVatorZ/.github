@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: NiloVatorZ Website & Partnerships
+    url: https://nilovatorz.com
+    about: Learn about our EdTech, Software/AI, and Hardware pillars or partner with us.
+  - name: Security Vulnerability Disclosure
+    url: mailto:nilovators@gmail.com
+    about: Report security issues privately instead of opening a public issue.
+  - name: General Inquiries & Support
+    url: mailto:nilovators@gmail.com
+    about: Reach the NiloVatorZ team for competitions, bootcamps, or client inquiries.

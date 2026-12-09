@@ -1,0 +1,42 @@
+name: Feature Request
+description: Propose a new feature, UX improvement, curriculum module, or hardware enhancement
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We build **UX-first** software, practical AI, and hands-on STEAM systems. Share the user problem first, then your proposed solution.
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: Pillar
+      options:
+        - EdTech, Competitions & Talent
+        - Software, AI & Smart Systems
+        - Hardware, IoT & Prototyping
+        - Developer Experience / CI
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: User Pain Point / Problem Statement
+      description: Who is this for, and what problem does it solve?
+      placeholder: "As a student / organizer / developer, I need..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the ideal UX, workflow, API, or hardware behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or Acceptance Criteria
+      description: Any alternative approaches considered or concrete criteria for "done"?
+    validations:
+      required: false
